@@ -1,7 +1,7 @@
 <a href="https://www.junevicabello.site">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg">
-    <img src="./assets/intro-light.svg" width="100%" alt="June Vic Abello, full stack developer. BS Computer Science, Gordon College.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/runner-dark.svg">
+    <img src="./assets/runner-light.svg" width="100%" alt="June Vic Abello, full stack developer. BS Computer Science, Gordon College.">
   </picture>
 </a>
 
