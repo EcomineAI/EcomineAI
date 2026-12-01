@@ -38,6 +38,19 @@ My [portfolio](https://www.junevicabello.site) is a project of its own: pixel bu
 
 I run open models (Qwen, Gemma, Llama) on my own PC with LM Studio, and design with Figma, Canva and Blender.
 
+## What I'm learning
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/learning-dark.svg">
+  <img src="./assets/learning-light.svg" width="100%" alt="Currently learning: AI agents, MCP servers, n8n automation, local LLMs, quantization, RAG pipelines, Linux, cybersecurity, testing and CI">
+</picture>
+
+- **AI and automation:** building agents that use tools, connecting them through MCP, and automating tasks with n8n
+- **Local AI:** fitting quantized models onto my own GPU and grounding their answers with RAG
+- **Systems and security:** Linux, networking, security basics, and automated testing with CI
+
+**Next up:** Docker and self-hosting, end-to-end tests, and GitHub Actions pipelines
+
 ## Contribution skyline
 
 <picture>
