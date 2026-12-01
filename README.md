@@ -41,15 +41,16 @@ I run open models (Qwen, Gemma, Llama) on my own PC with LM Studio, and design w
 ## What I'm learning
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/learning-dark.svg">
-  <img src="./assets/learning-light.svg" width="100%" alt="Currently learning: AI agents, MCP servers, n8n automation, local LLMs, quantization, RAG pipelines, Linux, cybersecurity, testing and CI">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg">
+  <img src="./assets/pipeline-light.svg" width="100%" alt="Currently learning: AI agents, MCP servers, n8n automation, local LLMs, quantization, RAG pipelines, Linux, networking, cybersecurity, TypeScript, Playwright, testing and CI">
 </picture>
 
 - **AI and automation:** building agents that use tools, connecting them through MCP, and automating tasks with n8n
 - **Local AI:** fitting quantized models onto my own GPU and grounding their answers with RAG
-- **Systems and security:** Linux, networking, security basics, and automated testing with CI
+- **Systems and security:** Linux, networking and security basics
+- **Web and testing:** TypeScript, and end-to-end tests with Playwright running in CI
 
-**Next up:** Docker and self-hosting, end-to-end tests, and GitHub Actions pipelines
+**Next up:** Docker and self-hosting, and GitHub Actions pipelines
 
 ## Contribution skyline
 
