@@ -1,0 +1,20 @@
+name: Update skyline
+on:
+  schedule:
+    - cron: '17 16 * * *' # 12:17 AM in the Philippines
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/skyline.py
+      - run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update contribution skyline'
+          git push
